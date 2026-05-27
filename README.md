@@ -1,8 +1,6 @@
 # VDAART_BMI
 Delivery Mode Matters: Impacts of Intrapartum Cesarean Delivery on Children’s BMI Development
 
-# Code for: Delivery Mode Matters: Impacts of Intrapartum Cesarean Delivery on Children’s BMI Development
-
 This repository contains the custom R scripts used for the statistical analysis and figure generation in the manuscript.
 
 ## 📊 Data Availability Statement
